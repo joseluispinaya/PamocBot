@@ -1,0 +1,5 @@
+onlyBuiltDependencies:
+  - '@leifermendez/baileys'
+  - esbuild
+  - protobufjs
+  - sharp
